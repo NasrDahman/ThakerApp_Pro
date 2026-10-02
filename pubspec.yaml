@@ -1,0 +1,30 @@
+name: thaker_pro
+description: A modern offline-first study planner with a secure independent AI gateway.
+publish_to: none
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.4.3
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.6
+  flutter_local_notifications: ^22.3.1
+  timezone: ^0.11.1
+  shared_preferences: ^2.5.5
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.16.1
+  isar_generator: ^3.1.0+1
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true

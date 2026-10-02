@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: thaker-ai-gateway
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: AI_API_URL
+        sync: false
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_MODEL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: '*'
+      - key: RATE_LIMIT_WINDOW_MS
+        value: '60000'
+      - key: RATE_LIMIT_MAX
+        value: '30'
+      - key: AI_TIMEOUT_MS
+        value: '45000'
